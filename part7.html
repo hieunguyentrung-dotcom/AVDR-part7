@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buổi 3 — Part 7: Reading Comprehension</title>
+<style>
+  :root{
+    --navy:#1E2761; --navy2:#2A3B7E; --gold:#B8860B; --gold-light:#D4A017;
+    --ice:#CADCFC; --bg:#F4F6FC; --card:#FFFFFF; --text:#222; --green:#1E7A34; --red:#B3261E;
+  }
+  *{box-sizing:border-box;}
+  body{font-family:'Segoe UI',Calibri,Arial,sans-serif;background:var(--bg);color:var(--text);margin:0;padding:0;}
+  header{background:var(--navy);color:#fff;padding:28px 5vw;}
+  header h1{margin:0 0 6px 0;font-size:1.7rem;}
+  header p{margin:0;color:var(--ice);font-style:italic;}
+  main{max-width:900px;margin:0 auto;padding:24px 5vw 80px;}
+  section{background:var(--card);border-radius:10px;padding:20px 24px;margin-bottom:22px;box-shadow:0 1px 4px rgba(0,0,0,.08);}
+  h2{color:var(--navy);border-bottom:3px solid var(--navy);padding-bottom:6px;font-size:1.25rem;}
+  ul{padding-left:20px;} li{margin-bottom:8px;}
+  table{width:100%;border-collapse:collapse;margin-top:10px;}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #e0e0e0;font-size:0.95rem;}
+  th{background:var(--navy);color:#fff;}
+  tr:nth-child(even){background:#f2f4fb;}
+  .passage{background:#fbfbfe;border:1px dashed #b9c3e6;border-radius:8px;padding:14px 16px;margin:14px 0;line-height:1.6;}
+  .passage-vn{margin-top:10px;padding-top:10px;border-top:1px dashed #b9c3e6;color:#444;font-size:0.92rem;}
+  .qtrans{color:#555;font-style:italic;font-size:0.9rem;margin-bottom:10px;}
+  .opttrans{color:#777;font-style:italic;font-size:0.85rem;}
+  .qbox{border:1px solid #e2e6f5;border-radius:8px;padding:14px 16px;margin-bottom:14px;}
+  .qtext{font-weight:600;margin-bottom:4px;}
+  .opt{display:block;width:100%;text-align:left;padding:8px 12px;margin-bottom:6px;border:1px solid #ccd4ee;border-radius:6px;background:#fafbff;cursor:pointer;font-size:0.95rem;transition:.15s;}
+  .opt:hover{background:#eef1fb;}
+  .opt.selected{border-color:var(--navy2);background:#e3e8fb;font-weight:600;}
+  .opt.correct{background:#e5f5e8;border-color:var(--green);color:var(--green);font-weight:700;}
+  .opt.incorrect{background:#fbe9e7;border-color:var(--red);color:var(--red);font-weight:700;}
+  .explain{display:none;margin-top:8px;padding:8px 12px;background:#fff8e6;border-left:4px solid var(--gold-light);font-size:0.9rem;border-radius:4px;}
+  .hintbtn{background:none;border:1px solid var(--gold-light);color:var(--gold);padding:5px 12px;border-radius:20px;font-size:0.85rem;cursor:pointer;margin-top:4px;}
+  .hintbtn:hover{background:var(--gold-light);color:#fff;}
+  .hintbox{display:none;margin-top:8px;padding:8px 12px;background:#fdf4e3;border-left:4px solid var(--gold-light);font-size:0.88rem;border-radius:4px;color:#6b5210;}
+  .unlockbar{text-align:center;margin:28px 0;}
+  .password-row{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;}
+  .password-row input{padding:11px 14px;border:1px solid #ccd4ee;border-radius:8px;font-size:1rem;min-width:220px;}
+  .unlockbar button{background:var(--gold-light);color:var(--navy);border:none;padding:12px 28px;font-size:1rem;font-weight:700;border-radius:30px;cursor:pointer;}
+  .unlockbar button:hover{background:var(--gold);color:#fff;}
+  #passmsg{text-align:center;margin-top:10px;font-weight:600;min-height:24px;}
+  #score{text-align:center;font-size:1.1rem;font-weight:700;color:var(--navy);margin-top:14px;display:none;}
+  .badge{display:inline-block;background:var(--navy);color:#fff;border-radius:50%;width:34px;height:34px;line-height:34px;text-align:center;font-weight:700;margin-right:10px;}
+</style>
+</head>
+<body>
+<header>
+  <h1>📘 BUỔI 3 — PART 7: Reading Comprehension</h1>
+  <p>Tài liệu tự học trước buổi học · TOEIC Reading Test 1</p>
+</header>
+<main>
+
+  <section>
+    <h2>1. Chiến thuật &amp; mẹo làm bài</h2>
+    <ul>
+      <li>Đọc <b>câu hỏi trước</b>, xác định từ khoá cần tìm, sau đó quét (scan) văn bản — không đọc dịch toàn bài.</li>
+      <li>5 dạng câu hỏi thường gặp: <b>main idea</b> (ý chính), <b>detail</b> (chi tiết), <b>inference</b> (suy luận), <b>từ vựng theo văn cảnh</b>, <b>sentence insertion</b>.</li>
+      <li>Với câu từ vựng theo văn cảnh: thay từ trong đáp án vào câu gốc, xem nghĩa có giữ nguyên không.</li>
+      <li>Quản lý thời gian: ưu tiên văn bản đơn trước, để văn bản đôi/ba về sau nếu thiếu thời gian.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. Từ vựng trọng tâm — paraphrase thường gặp</h2>
+    <table>
+      <tr><th>Từ</th><th>Nghĩa / từ đồng nghĩa</th></tr>
+      <tr><td>accommodate</td><td>= to allow, to fit in (chấp nhận, sắp xếp phù hợp)</td></tr>
+      <tr><td>complimentary</td><td>= free of charge (miễn phí)</td></tr>
+      <tr><td>mandatory</td><td>= required, compulsory (bắt buộc)</td></tr>
+      <tr><td>in light of</td><td>= because of, considering (xét đến, vì lý do)</td></tr>
+      <tr><td>reimburse</td><td>= to pay back (hoàn tiền)</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>💡 Mẹo nâng cao — Part 7</h2>
+    <ul>
+      <li>Với văn bản đôi/ba, luôn đọc câu hỏi trước để biết cần đối chiếu bao nhiêu văn bản, rồi mới đọc bài.</li>
+      <li>Câu dạng NOT/EXCEPT nên làm sau cùng vì tốn thời gian nhất — phải xác nhận đúng cả 3 đáp án còn lại.</li>
+      <li>Số liệu (ngày, giá, số lượng) thường bị "đánh tráo" giữa các văn bản trong bài đôi/ba — đọc kỹ văn bản nào chứa số liệu được hỏi.</li>
+      <li>Với câu suy luận (inference), đáp án đúng thường diễn đạt lại (paraphrase) ý đã có trong bài, không thêm thông tin mới.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Luyện tập (1 văn bản, 4 câu — làm trong 4 phút)</h2>
+    <p><b>Questions 1–4 refer to the following e-mail.</b></p>
+    <div class="passage">
+      To: All Staff<br>From: HR Department<br>Subject: Annual Health Check-Up<br>Date: March 10<br><br>
+      Dear Team,<br>
+      As part of our commitment to employee wellness, the company will host its annual health check-up event on March 25 in the main conference room. All employees are encouraged to participate, though attendance is optional. The check-up includes basic screenings such as blood pressure, vision, and cholesterol tests, and typically takes about 20 minutes per person. Please sign up using the online form by March 18 to reserve a time slot. Walk-ins will be accommodated only if time permits. Employees who complete the check-up will receive a $20 gift card as a token of appreciation.<br><br>
+      Best regards,<br>HR Department
+      <div class="passage-vn"><b>Bản dịch tham khảo:</b><br>
+      Kính gửi: Toàn thể nhân viên · Từ: Phòng Nhân sự · Chủ đề: Khám sức khỏe định kỳ hằng năm · Ngày: 10 tháng 3<br><br>
+      Kính gửi mọi người,<br>
+      Nhằm thể hiện cam kết chăm sóc sức khỏe nhân viên, công ty sẽ tổ chức sự kiện khám sức khỏe định kỳ hằng năm vào ngày 25 tháng 3 tại phòng họp chính. Tất cả nhân viên được khuyến khích tham gia, tuy nhiên việc tham dự không bắt buộc. Đợt khám bao gồm các xét nghiệm cơ bản như đo huyết áp, thị lực và cholesterol, thường mất khoảng 20 phút mỗi người. Vui lòng đăng ký qua biểu mẫu trực tuyến trước ngày 18 tháng 3 để giữ chỗ. Trường hợp không đăng ký trước chỉ được tiếp nhận nếu còn thời gian. Nhân viên hoàn thành khám sức khỏe sẽ nhận được một thẻ quà tặng trị giá 20 đô la như một lời cảm ơn.<br><br>
+      Trân trọng,<br>Phòng Nhân sự</div>
+    </div>
+    <div id="quiz"></div>
+    <div class="unlockbar">
+      <div class="password-row">
+        <input id="passwordInput" type="password" inputmode="numeric"
+               placeholder="Nhập mật khẩu" aria-label="Mật khẩu xem đáp án"
+               onkeydown="if(event.key==='Enter') unlock()">
+        <button type="button" onclick="unlock()">🔒 Kiểm tra đáp án</button>
+      </div>
+      <div id="passmsg" aria-live="polite"></div>
+      <div id="score"></div>
+    </div>
+  </section>
+
+</main>
+
+<script>
+const questions = [
+{q:"What is the purpose of the e-mail?",
+ qvi:"Mục đích của email này là gì?",
+ opts:[["To announce a new health insurance policy","Thông báo chính sách bảo hiểm y tế mới"],["To invite employees to a wellness event","Mời nhân viên tham gia sự kiện chăm sóc sức khỏe"],["To request employee feedback on benefits","Xin ý kiến phản hồi của nhân viên về phúc lợi"],["To report the results of a recent survey","Báo cáo kết quả một khảo sát gần đây"]], correct:1,
+ hint:"Câu hỏi này hỏi về ý chính/mục đích chung của cả email, không phải một chi tiết nhỏ.",
+ explain:"Email mời nhân viên tham gia sự kiện khám sức khoẻ hằng năm — đây là mục đích chính (main idea)."},
+{q:"According to the e-mail, what must employees do by March 18?",
+ qvi:"Theo email, nhân viên phải làm gì trước ngày 18 tháng 3?",
+ opts:[["Attend a training session","Tham dự một buổi đào tạo"],["Submit a medical form","Nộp một biểu mẫu y tế"],["Sign up for a time slot","Đăng ký một khung giờ"],["Pay a registration fee","Đóng phí đăng ký"]], correct:2,
+ hint:"Tìm cụm chứa mốc thời gian \"March 18\" trong bài.",
+ explain:"\"Please sign up using the online form by March 18 to reserve a time slot.\""},
+{q:"The word \"accommodated\" is closest in meaning to",
+ qvi:"Từ \"accommodated\" gần nghĩa nhất với",
+ opts:[["rejected","từ chối"],["accepted","chấp nhận"],["scheduled","lên lịch"],["charged","tính phí"]], correct:1,
+ hint:"Thử thay từng đáp án vào câu chứa từ \"accommodated\" xem nghĩa có giữ nguyên không.",
+ explain:"\"Walk-ins will be accommodated\" = khách vãng lai sẽ được tiếp nhận/chấp nhận nếu còn thời gian."},
+{q:"What will employees receive after completing the check-up?",
+ qvi:"Nhân viên sẽ nhận được gì sau khi hoàn thành khám sức khỏe?",
+ opts:[["A day off","Một ngày nghỉ"],["A certificate","Một chứng chỉ"],["A gift card","Một thẻ quà tặng"],["A discount coupon","Một phiếu giảm giá"]], correct:2,
+ hint:"Tìm câu ở cuối đoạn văn nói về phần thưởng.",
+ explain:"\"Employees who complete the check-up will receive a $20 gift card...\""}
+];
+
+const quizDiv = document.getElementById('quiz');
+const selections = new Array(questions.length).fill(null);
+const letters = ['A','B','C','D'];
+
+questions.forEach((item, qi) => {
+  const box = document.createElement('div');
+  box.className = 'qbox';
+  box.innerHTML = `<div class="qtext"><span class="badge">${qi+1}</span>${item.q}</div>` +
+    `<div class="qtrans">→ ${item.qvi}</div>` +
+    `<button class="hintbtn" onclick="toggleHint(${qi})">💡 Gợi ý</button>` +
+    `<div class="hintbox" id="hint${qi}">${item.hint}</div>` +
+    item.opts.map((opt,oi)=>`<button class="opt" id="q${qi}o${oi}" onclick="select(${qi},${oi})">(${letters[oi]}) ${opt[0]} <span class="opttrans">— ${opt[1]}</span></button>`).join('') +
+    `<div class="explain" id="exp${qi}"><b>Giải thích:</b> ${item.explain}</div>`;
+  quizDiv.appendChild(box);
+});
+
+function toggleHint(qi){
+  const box = document.getElementById(`hint${qi}`);
+  box.style.display = box.style.display === 'block' ? 'none' : 'block';
+}
+
+function select(qi, oi){
+  selections[qi] = oi;
+  for(let i=0;i<4;i++){
+    document.getElementById(`q${qi}o${i}`).classList.remove('selected');
+  }
+  document.getElementById(`q${qi}o${oi}`).classList.add('selected');
+}
+
+function unlock(){
+  const input = document.getElementById('passwordInput');
+  const passmsg = document.getElementById('passmsg');
+  const pass = input.value.trim();
+
+  if(pass !== "8378"){
+    passmsg.style.color = "var(--red)";
+    passmsg.textContent = "Mật khẩu không đúng. Vui lòng thử lại.";
+    input.focus();
+    input.select();
+    return;
+  }
+
+  passmsg.style.color = "var(--green)";
+  passmsg.textContent = "Mật khẩu chính xác. Đáp án đã được mở.";
+
+  let score = 0;
+  questions.forEach((item, qi) => {
+    for(let i=0;i<4;i++){
+      const btn = document.getElementById(`q${qi}o${i}`);
+      btn.classList.remove('selected', 'correct', 'incorrect');
+      if(i === item.correct){ btn.classList.add('correct'); }
+      else if(selections[qi] === i){ btn.classList.add('incorrect'); }
+    }
+    if(selections[qi] === item.correct) score++;
+    document.getElementById(`exp${qi}`).style.display = 'block';
+  });
+
+  const scoreDiv = document.getElementById('score');
+  scoreDiv.style.display = 'block';
+  scoreDiv.textContent = `Kết quả: ${score}/${questions.length} câu đúng`;
+}
+</script>
+</body>
+</html>
